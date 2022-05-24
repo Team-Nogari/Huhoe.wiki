@@ -16,7 +16,9 @@
 <summary>설계 및 구현</summary>
 <div markdown="1">
 
-+ MVVM + Clean Architecture
++ MVVM with Clean Architecture
+
++ RxSwift
 
 </div>
 </details>
