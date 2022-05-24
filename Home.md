@@ -1,5 +1,24 @@
 # 후회 - 그 때 샀으면 지금은 얼마일까?
-<img src="https://i.imgur.com/kZiWHOT.png" width="250" height="250">
+
+![image](https://user-images.githubusercontent.com/70251136/169486601-47e9ec88-1df7-4570-b6f9-467075d7e099.png)
+
+> **후회 - 그 때 샀으면 지금 얼마일까?**
+> 
+> 그 때 샀다면.. 지금 얼마였을까? 
+> 상상만 하지말고, 과거와 실시간 가격을 비교해보세요!
+> 
+> 개발 기간 : 2022.04.06 ~ 업데이트 진행 중
+>
+> 출시 날짜 : 2022.05.22
+
+## 앱 스토어 링크
+[<img src="https://i.imgur.com/kZiWHOT.png" width="100" height="100">](https://apps.apple.com/kr/app/%ED%9B%84%ED%9A%8C-%EA%B7%B8-%EB%95%8C-%EC%83%80%EC%9C%BC%EB%A9%B4-%EC%A7%80%EA%B8%88-%EC%96%BC%EB%A7%88%EC%9D%BC%EA%B9%8C/id1624645983)
+
+## 개발자 소개
+|임지성|황제하|
+|:---:|:---:|
+|<img src="https://i.imgur.com/HlOi6PK.jpg" width="250" height="250">|<img src="https://i.imgur.com/i9r6sJJ.jpg" width="250" height="250">|
+|[@yim2627](https://github.com/yim2627)|[@HJEHA](https://github.com/HJEHA)|
 
 ## 그라운드 룰
 
