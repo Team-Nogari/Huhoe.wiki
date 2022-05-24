@@ -24,6 +24,9 @@
 
 ### 컨벤션
 
+- 파일명, 변수명 약자 ❌
+- Style Share Swift 스타일 가이드(https://github.com/StyleShare/swift-style-guide)
+
 ### 브랜치 전략
 
 ## 기술
