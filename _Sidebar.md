@@ -27,7 +27,7 @@
 <summary>트러블 슈팅</summary>
 <div markdown="2">
 
-- [Zip vs CombineLatest]()
+- [Zip vs CombineLatest](https://github.com/Team-Nogari/Huhoe/wiki/Zip-vs-CombineLatest)
 - [Observable 중첩]()
 - [Date Picker Modally]()
 - [Tap Gesture Event]()
