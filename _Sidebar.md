@@ -28,7 +28,7 @@
 <div markdown="2">
 
 - [Zip vs CombineLatest](https://github.com/Team-Nogari/Huhoe/wiki/Zip-vs-CombineLatest)
-- [Observable 중첩]()
+- [Observable 중첩](https://github.com/Team-Nogari/Huhoe/wiki/Observable-%EC%A4%91%EC%B2%A9)
 - [Date Picker Modally]()
 - [Tap Gesture Event]()
 - [온보딩 뷰(튜토리얼) 메모리 누수]()
