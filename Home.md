@@ -35,8 +35,8 @@
   - [RxSwift](https://github.com/Team-Nogari/Huhoe/wiki/RxSwift)
 
 + 트러블 슈팅
+  - [코인 날짜별 종가 차트 구현](https://github.com/Team-Nogari/Huhoe/wiki/%EC%BD%94%EC%9D%B8-%EB%82%A0%EC%A7%9C%EB%B3%84-%EC%A2%85%EA%B0%80-%EC%B0%A8%ED%8A%B8-%EA%B5%AC%ED%98%84)
   - [Zip vs CombineLatest](https://github.com/Team-Nogari/Huhoe/wiki/Zip-vs-CombineLatest)
-  - [Observable 중첩](https://github.com/Team-Nogari/Huhoe/wiki/Observable-%EC%A4%91%EC%B2%A9)
   - [Date Picker Modally](https://github.com/Team-Nogari/Huhoe/wiki/Date-Picker-Modally)
   - [Tap Gesture Event](https://github.com/Team-Nogari/Huhoe/wiki/Tap-Gesture-Event)
   - [온보딩 뷰(튜토리얼) 메모리 누수](https://github.com/Team-Nogari/Huhoe/wiki/%EC%98%A8%EB%B3%B4%EB%94%A9-%EB%B7%B0(%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC)-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%88%84%EC%88%98)
