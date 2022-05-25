@@ -17,7 +17,7 @@
 <summary>설계 및 구현</summary>
 <div markdown="1">
 
-- [MVVM with Clean Architecture]()
+- [MVVM with Clean Architecture](https://github.com/Team-Nogari/Huhoe/wiki/MVVM-with-Clean-Architecture)
 - [RxSwift](https://github.com/Team-Nogari/Huhoe/wiki/RxSwift)
 
 </div>
